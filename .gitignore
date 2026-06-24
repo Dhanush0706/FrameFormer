@@ -1,0 +1,21 @@
+# ML data
+data/
+
+# Model checkpoints
+checkpoints/
+
+# Training outputs
+outputs/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment files
+.env
+
+# Large model files
+*.pt
+*.pth
+*.ckpt
+*.bin
